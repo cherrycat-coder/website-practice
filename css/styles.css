@@ -1,0 +1,243 @@
+/* ============ Tokens ============ */
+:root{
+  --bg:#f3eee3;
+  --beige:#e9e1d2;
+  --beige2:#ded3bf;
+  --green:#6f7a5a;
+  --green-dark:#5c674a;
+  --text:#5b4f3d;
+  --muted:#8a7f6c;
+  --card:#faf7f0;
+  --line:#d8cdb8;
+  --serif:'Noto Serif KR',serif;
+  --sans:'Noto Sans KR',sans-serif;
+  --max:1080px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.6;
+  font-weight:400;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* ============ Buttons ============ */
+.btn{
+  display:inline-block;
+  padding:14px 34px;
+  border-radius:4px;
+  font-size:15px;
+  font-weight:500;
+  cursor:pointer;
+  border:1px solid transparent;
+  transition:.25s;
+}
+.btn--primary{background:var(--green);color:#fff}
+.btn--primary:hover{background:var(--green-dark)}
+.btn--outline{background:transparent;border-color:var(--green);color:var(--green)}
+.btn--outline:hover{background:var(--green);color:#fff}
+.btn--sm{padding:9px 22px;font-size:13px}
+
+/* ============ Top bar ============ */
+.topbar{background:var(--beige2);font-size:12px}
+.topbar__menu{display:flex;justify-content:flex-end;gap:18px;list-style:none;padding:7px 0}
+.topbar__menu a{color:var(--muted)}
+.topbar__menu a:hover{color:var(--text)}
+
+/* ============ Header ============ */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,238,227,.92);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .25s;
+}
+.header.scrolled{box-shadow:0 4px 18px rgba(80,70,50,.12)}
+.header__inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--text)}
+.logo__mark{color:var(--green)}
+.gnb{display:flex;gap:24px;font-size:14px}
+.gnb a{color:var(--text);padding:6px 0;position:relative}
+.gnb a:hover{color:var(--green)}
+.gnb a:hover::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--green)}
+
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px}
+.hamburger span{width:24px;height:2px;background:var(--text);transition:.3s}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;
+  min-height:440px;
+  display:flex;align-items:center;
+  background:linear-gradient(120deg,#cbbda4,#b6a589 55%,#9a8a6f);
+  color:#fff;
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 60px),
+    radial-gradient(circle at 18% 60%,rgba(255,255,255,.22),transparent 38%);
+}
+.hero__overlay{position:absolute;inset:0;background:rgba(70,58,42,.32)}
+.hero__inner{position:relative;text-align:center}
+.hero__sub{font-size:17px;letter-spacing:.04em;margin-bottom:10px;text-shadow:0 1px 4px rgba(0,0,0,.3)}
+.hero__title{font-family:var(--serif);font-size:46px;font-weight:600;margin-bottom:22px;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.hero__desc{font-size:15px;line-height:1.8;margin-bottom:30px;text-shadow:0 1px 4px rgba(0,0,0,.3)}
+.hero__desc b{color:#f0e6c8}
+.hero__cta{box-shadow:0 6px 18px rgba(0,0,0,.2)}
+
+/* ============ Stats ============ */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats__inner{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.stat{padding:40px 10px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat__num{font-family:var(--serif);font-size:38px;font-weight:600;color:var(--green)}
+.stat__unit{font-size:18px;margin-left:2px}
+.stat__label{font-size:14px;color:var(--muted);margin-top:6px}
+
+/* ============ Section base ============ */
+.section{padding:84px 0}
+.section--beige{background:var(--beige)}
+.section--beige2{background:var(--beige2)}
+.section__eyebrow{
+  text-align:center;font-size:13px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--green);margin-bottom:10px;
+  font-family:var(--serif);font-style:italic;
+}
+.section__title{
+  text-align:center;font-family:var(--serif);font-size:32px;
+  font-weight:600;margin-bottom:18px;
+}
+.section__lead{text-align:center;color:var(--muted);font-size:15px;margin-bottom:46px}
+.section__more{text-align:center;margin-top:44px}
+
+/* ============ Grid ============ */
+.grid{display:grid;gap:24px}
+.grid--4{grid-template-columns:repeat(4,1fr)}
+.grid--2{grid-template-columns:repeat(2,1fr)}
+
+/* ============ Review cards ============ */
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(90,79,61,.14)}
+.card__thumb{height:150px}
+.card__title{font-family:var(--serif);font-size:17px;font-weight:600;padding:18px 18px 6px}
+.card__text{font-size:13px;color:var(--muted);padding:0 18px;line-height:1.7;min-height:66px}
+.card__by{display:block;font-size:12px;color:var(--green);padding:12px 18px 18px}
+
+/* ============ Program ============ */
+.program{display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:start}
+.program__title{font-family:var(--serif);font-size:34px;font-weight:600;line-height:1.3;margin:6px 0 18px}
+.program__desc{color:var(--muted);font-size:14px;line-height:1.9}
+.program .section__eyebrow{text-align:left}
+.prog-card{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  border-radius:6px;padding:22px 24px;transition:.25s;
+  /* 기본값 — 섹션별 오버라이드 아래에 있음 */
+  background:var(--beige);border:1px solid rgba(0,0,0,.06);
+}
+/* 연애코칭: 섹션(#e9e1d2)보다 밝은 크림으로 톤온톤 */
+#program-love .prog-card{background:#f2ece1;border-color:rgba(180,160,130,.18)}
+/* 심리상담: 섹션(#ded3bf)보다 밝은 크림화이트로 톤온톤 */
+#program-mind .prog-card{background:#faf6ee;border-color:rgba(180,160,130,.15)}
+
+.prog-card:hover{transform:translateY(-4px);box-shadow:0 10px 22px rgba(90,79,61,.13)}
+#program-love .prog-card:hover{border-color:rgba(111,122,90,.35)}
+#program-mind .prog-card:hover{border-color:rgba(111,122,90,.4)}
+
+.prog-card__text{flex:1;min-width:0}
+.prog-card__img{flex-shrink:0;width:96px;height:96px}
+/* 투명 배경 PNG라 어떤 카드색 위에도 자연스럽게 녹아듦 */
+.prog-card__img img{width:100%;height:100%;object-fit:contain;transition:.4s}
+.prog-card:hover .prog-card__img img{transform:scale(1.06)}
+.prog-card h3{font-family:var(--serif);font-size:18px;font-weight:600;margin-bottom:8px}
+.prog-card p{font-size:13px;color:var(--muted);line-height:1.7}
+
+/* ============ Column ============ */
+.col-card{position:relative;border-radius:6px;overflow:hidden;display:block;aspect-ratio:3/4}
+.col-card__img{position:absolute;inset:0;transition:.4s;background-size:cover;background-position:center}
+.col-card:hover .col-card__img{transform:scale(1.06)}
+.col-card::after{display:none}
+.col-card__label{display:none}
+
+/* ============ Board ============ */
+.board{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border-top:2px solid var(--green)}
+.board th,.board td{padding:15px 14px;border-bottom:1px solid var(--line);text-align:left}
+.board th{color:var(--muted);font-weight:500;font-size:13px;background:rgba(0,0,0,.015)}
+.board__no{width:64px;text-align:center}
+.board__cat{width:170px}
+.board td.board__no{text-align:center;color:var(--muted)}
+.board__cat-tag{color:var(--green);font-size:13px}
+.board__subject a:hover{color:var(--green)}
+.board__cmt{color:var(--green);font-size:12px;margin-left:6px}
+.board tbody tr:hover{background:rgba(111,122,90,.05)}
+
+.board__foot{display:flex;align-items:center;justify-content:space-between;margin-top:26px;position:relative}
+.pagination{display:flex;gap:6px;margin:0 auto}
+.pagination button{
+  width:34px;height:34px;border:1px solid var(--line);background:var(--card);
+  border-radius:4px;cursor:pointer;font-size:13px;color:var(--text);transition:.2s;
+}
+.pagination button:hover{border-color:var(--green);color:var(--green)}
+.pagination button.active{background:var(--green);color:#fff;border-color:var(--green)}
+
+/* ============ Brand ============ */
+.brand{background:var(--beige2);padding:90px 0;text-align:center}
+.brand__title{font-family:var(--serif);font-size:27px;font-weight:600;letter-spacing:.04em;margin-bottom:18px}
+.brand__lead{color:var(--muted);font-size:15px;margin-bottom:46px}
+.brand__values{display:flex;justify-content:center;gap:70px;margin-bottom:46px;flex-wrap:wrap}
+.value{display:flex;flex-direction:column;gap:6px}
+.value__en{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--green)}
+.value__ko{font-size:14px;color:var(--muted)}
+
+/* ============ Footer ============ */
+.footer{background:#48402f;color:#cdc3ae;padding:54px 0;font-size:13px}
+.footer__inner{display:grid;grid-template-columns:280px 1fr;gap:40px}
+.footer__cs{font-size:12px;letter-spacing:.1em;color:#9a8f78}
+.footer__tel{font-family:var(--serif);font-size:28px;color:#fff;margin:6px 0}
+.footer__hours{color:#9a8f78}
+.footer__biz p{margin-bottom:6px;line-height:1.7}
+.footer__links{list-style:none;display:flex;gap:18px;margin:14px 0}
+.footer__links a:hover{color:#fff}
+.footer__copy{margin-top:14px;color:#8a8069}
+
+/* ============ Floating ============ */
+.floating{
+  position:fixed;right:22px;bottom:22px;z-index:60;
+  width:54px;height:54px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--green);color:#fff;font-size:22px;
+  box-shadow:0 8px 22px rgba(0,0,0,.25);transition:.25s;
+}
+.floating:hover{background:var(--green-dark);transform:translateY(-3px)}
+
+/* ============ Responsive ============ */
+@media(max-width:880px){
+  .gnb{
+    position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s;
+  }
+  .gnb.open{max-height:420px}
+  .gnb a{padding:14px 24px;border-bottom:1px solid var(--line)}
+  .hamburger{display:flex}
+  .grid--4{grid-template-columns:repeat(2,1fr)}
+  .program{grid-template-columns:1fr;gap:28px}
+  .program__title{font-size:28px}
+  .hero__title{font-size:34px}
+  .footer__inner{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+  .grid--4,.grid--2{grid-template-columns:1fr}
+  .stats__inner{grid-template-columns:1fr}
+  .stat{border-right:none;border-bottom:1px solid var(--line)}
+  .board__cat{display:none}
+  .board th.board__cat,.board td.board__cat{display:none}
+  .brand__values{gap:34px}
+  .section{padding:60px 0}
+}

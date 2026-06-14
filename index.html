@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>당신의 마음코치 — 마음 코칭 전문센터</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <ul class="topbar__menu">
+        <li><a href="#">로그인</a></li>
+        <li><a href="#">회원가입</a></li>
+        <li><a href="#">장바구니</a></li>
+        <li><a href="#">메시지</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark">❖</span> 당신의 마음코치
+      </a>
+      <nav class="gnb" id="gnb">
+        <a href="#">센터소개</a>
+        <a href="#">개인상담</a>
+        <a href="#program-love">연애코칭</a>
+        <a href="#program-mind">심리상담</a>
+        <a href="#review">코칭후기</a>
+        <a href="#">자주묻는질문</a>
+        <a href="#column">칼럼</a>
+        <a href="#board">상담문의</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="메뉴">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__inner">
+      <p class="hero__sub">내가 행복한 연애와 삶을 위한</p>
+      <h1 class="hero__title">마음 코칭 전문센터</h1>
+      <p class="hero__desc">
+        상담 분야 능력자 <b>100여 명</b>이 함께 운영<br />
+        더 이상 혼자 고민하지 마세요!
+      </p>
+      <a href="#board" class="btn btn--primary hero__cta">오늘 상담문의</a>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container stats__inner">
+      <div class="stat">
+        <div class="stat__num"><span data-count="1061">0</span><span class="stat__unit">명</span></div>
+        <div class="stat__label">누적 코칭 수</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="1">0</span><span class="stat__unit">명</span></div>
+        <div class="stat__label">예약 가능</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num"><span data-count="5">0</span><span class="stat__unit">건</span></div>
+        <div class="stat__label">예약 완료</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEW -->
+  <section class="section" id="review">
+    <div class="container">
+      <p class="section__eyebrow">Best Review</p>
+      <h2 class="section__title">내담자 베스트 후기</h2>
+      <p class="section__lead">
+        내담자분이 자세히 작성해주신 마음코칭 상담 후기,<br />
+        살아가며 힘든 시기일수록 찾아오는 코칭에서 행복과 위안을 주셨다는…
+      </p>
+
+      <div class="grid grid--4">
+        <article class="card review">
+          <div class="card__thumb" style="background-image:url('image/후기이미지1.png');background-size:cover;background-position:center"></div>
+          <h3 class="card__title">새로 고침 후기</h3>
+          <p class="card__text">코칭을 받으며 제 자신을 객관적으로 보게 되었어요. 닫혀있던 마음이 열리는 기분이었습니다.</p>
+          <span class="card__by">김○○</span>
+        </article>
+        <article class="card review">
+          <div class="card__thumb" style="background-image:url('image/후기이미지2.png');background-size:cover;background-position:center"></div>
+          <h3 class="card__title">상담사님, 감사</h3>
+          <p class="card__text">막막했던 연애 고민을 솔직하게 털어놓을 수 있어 좋았습니다. 다시 일어설 용기를 얻었어요.</p>
+          <span class="card__by">이○○</span>
+        </article>
+        <article class="card review">
+          <div class="card__thumb" style="background-image:url('image/후기이미지3.png');background-size:cover;background-position:center"></div>
+          <h3 class="card__title">내일이 기대돼요</h3>
+          <p class="card__text">반복되던 패턴의 원인을 알게 되니 한결 가벼워졌습니다. 진심 어린 조언 감사드립니다.</p>
+          <span class="card__by">박○○</span>
+        </article>
+        <article class="card review">
+          <div class="card__thumb" style="background-image:url('image/후기이미지4.png');background-size:cover;background-position:center"></div>
+          <h3 class="card__title">소개로 찾아왔어요</h3>
+          <p class="card__text">친구 소개로 시작했는데 정말 만족스러웠어요. 따뜻하게 들어주셔서 큰 힘이 됐습니다.</p>
+          <span class="card__by">최○○</span>
+        </article>
+      </div>
+      <div class="section__more">
+        <a href="#" class="btn btn--primary">코칭 후기 더보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAM 1 : 연애코칭 -->
+  <section class="section section--beige" id="program-love">
+    <div class="container program">
+      <div class="program__head">
+        <p class="section__eyebrow">Program</p>
+        <h2 class="program__title">연애코칭<br />프로그램</h2>
+        <p class="program__desc">반복되는 연애 패턴을<br />깊이 들여다보고 회복하는<br />맞춤 코칭 프로그램</p>
+      </div>
+      <div class="program__grid grid grid--2">
+        <article class="prog-card">
+          <div class="prog-card__text"><h3>재회 코칭</h3><p>관계에서 상처 회복과 재회 가능성을 높이고 싶은 분들을 위해</p></div>
+          <div class="prog-card__img"><img src="image/재회코칭.png" alt="재회 코칭" /></div>
+        </article>
+        <article class="prog-card">
+          <div class="prog-card__text"><h3>싱글 코칭</h3><p>나에게 맞는 행복한 연애를 시작하고 싶은, 누군가 있는 분들을 위해</p></div>
+          <div class="prog-card__img"><img src="image/싱글코칭.png" alt="싱글 코칭" /></div>
+        </article>
+        <article class="prog-card">
+          <div class="prog-card__text"><h3>커플/부부 코칭</h3><p>갈등, 권태, 다툼 관계의 회복이 필요한 커플과 부부를 위해</p></div>
+          <div class="prog-card__img"><img src="image/커플부부코칭.png" alt="커플/부부 코칭" /></div>
+        </article>
+        <article class="prog-card">
+          <div class="prog-card__text"><h3>짝사랑 코칭</h3><p>혼자만의 마음, 다가갈 용기를 찾고 싶은 분들을 위해</p></div>
+          <div class="prog-card__img"><img src="image/짝사랑코칭.png" alt="짝사랑 코칭" /></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAM 2 : 심리상담 -->
+  <section class="section section--beige2" id="program-mind">
+    <div class="container program">
+      <div class="program__head">
+        <p class="section__eyebrow">Program</p>
+        <h2 class="program__title">심리상담<br />프로그램</h2>
+        <p class="program__desc">마음의 어려움을<br />전문 상담사와 함께<br />풀어가는 프로그램</p>
+      </div>
+      <div class="program__grid grid grid--2">
+        <article class="prog-card"><div class="prog-card__text"><h3>불안 상담</h3><p>이유 없이 불안하고 초조한 마음을 다스리고 싶은 분들을 위해</p></div><div class="prog-card__img"><img src="image/불안상담.png" alt="불안 상담" /></div></article>
+        <article class="prog-card"><div class="prog-card__text"><h3>대인관계 상담</h3><p>사람과의 관계가 어려워 힘들어하시는 분들을 위해</p></div><div class="prog-card__img"><img src="image/대인관계상담.png" alt="대인관계 상담" /></div></article>
+        <article class="prog-card"><div class="prog-card__text"><h3>우울증 상담</h3><p>무기력과 우울감이 반복되어 일상이 힘드신 분들을 위해</p></div><div class="prog-card__img"><img src="image/우울증상담.png" alt="우울증 상담" /></div></article>
+        <article class="prog-card"><div class="prog-card__text"><h3>강박 상담</h3><p>특정 생각·행동이 반복되어 괴로우신 분들을 위해</p></div><div class="prog-card__img"><img src="image/강박상담.png" alt="강박 상담" /></div></article>
+        <article class="prog-card"><div class="prog-card__text"><h3>스트레스 상담</h3><p>쌓여가는 긴장과 스트레스를 건강하게 풀고 싶은 분들을 위해</p></div><div class="prog-card__img"><img src="image/스트레스상담.png" alt="스트레스 상담" /></div></article>
+        <article class="prog-card"><div class="prog-card__text"><h3>성격변화 상담</h3><p>나의 모습을 이해하고 변화하고 싶은 분들을 위해</p></div><div class="prog-card__img"><img src="image/성격변화상담.png" alt="성격변화 상담" /></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLUMN -->
+  <section class="section" id="column">
+    <div class="container">
+      <p class="section__eyebrow">Column</p>
+      <h2 class="section__title">당신의 마음코치 칼럼</h2>
+      <p class="section__lead">
+        대인관계 갈등, 감정의 상처, 채워지지 않는 마음.<br />
+        당신의 마음고민이 조금 가벼워지도록 마음코치가 이야기를 나눕니다.
+      </p>
+
+      <div class="grid grid--4">
+        <a class="col-card" href="#">
+          <div class="col-card__img" style="background-image:url('image/card1_wound_comfort.png')"></div>
+          <span class="col-card__label">상처받은 마음을 위로하는 법</span>
+        </a>
+        <a class="col-card" href="#">
+          <div class="col-card__img" style="background-image:url('image/card2_relationship.png')"></div>
+          <span class="col-card__label">관계가 어려운 당신에게</span>
+        </a>
+        <a class="col-card" href="#">
+          <div class="col-card__img" style="background-image:url('image/card3_anxiety_habit.png')"></div>
+          <span class="col-card__label">불안을 다루는 작은 습관</span>
+        </a>
+        <a class="col-card" href="#">
+          <div class="col-card__img" style="background-image:url('image/card4_love_courage.png')"></div>
+          <span class="col-card__label">다시 사랑할 용기에 대하여</span>
+        </a>
+      </div>
+      <div class="section__more">
+        <a href="#" class="btn btn--primary">칼럼 더보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOARD -->
+  <section class="section section--beige" id="board">
+    <div class="container">
+      <p class="section__eyebrow">Consultation Inquiry</p>
+      <h2 class="section__title">상담 문의</h2>
+
+      <table class="board">
+        <thead>
+          <tr>
+            <th class="board__no">No</th>
+            <th class="board__cat">카테고리</th>
+            <th class="board__subject">제목</th>
+          </tr>
+        </thead>
+        <tbody id="board-body"><!-- JS 렌더 --></tbody>
+      </table>
+
+      <div class="board__foot">
+        <div class="pagination" id="pagination"></div>
+        <a href="#" class="btn btn--outline btn--sm">글쓰기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND STORY -->
+  <section class="brand">
+    <div class="container brand__inner">
+      <p class="section__eyebrow">Brand Story</p>
+      <h2 class="brand__title">Synergy : 시너지</h2>
+      <p class="brand__lead">
+        혼자보다 함께. 마음코치는 변화·진정성·공감의 시너지로 당신의 내일을 함께합니다.
+      </p>
+      <div class="brand__values">
+        <div class="value"><span class="value__en">Change</span><span class="value__ko">변화</span></div>
+        <div class="value"><span class="value__en">Authenticity</span><span class="value__ko">진정성</span></div>
+        <div class="value"><span class="value__en">Sympathy</span><span class="value__ko">공감</span></div>
+      </div>
+      <a href="#" class="btn btn--primary">센터소개 더보기</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <p class="footer__cs">CS센터</p>
+        <p class="footer__tel">070-5014-5032</p>
+        <p class="footer__hours">평일 10:00 ~ 19:00 · 주말/공휴일 휴무</p>
+      </div>
+      <div class="footer__col footer__biz">
+        <p>당신의 마음코치 · 대표 ○○○ · 사업자등록번호 000-00-00000</p>
+        <p>주소 : 서울특별시 ○○구 ○○로 00, 0층 · 통신판매업신고 0000-서울○○-0000</p>
+        <ul class="footer__links">
+          <li><a href="#">이용약관</a></li>
+          <li><a href="#">개인정보처리방침</a></li>
+          <li><a href="#">고객센터</a></li>
+        </ul>
+        <p class="footer__copy">© 2026 당신의 마음코치 Clone. 연습용 클론 페이지입니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING -->
+  <button class="floating" id="toTop" aria-label="문의하기">💬</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
